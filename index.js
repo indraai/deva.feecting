@@ -159,7 +159,7 @@ const FeectingDeva = new Deva({
   },
   onError(err, data, reject) {
     this.prompt(this.vars.messages.error);
-    return reject(err);
+    return reject ? reject(err) : Promise.reject(err);
   }
 });
 export default FeectingDeva
