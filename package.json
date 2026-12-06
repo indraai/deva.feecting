@@ -1,31 +1,31 @@
 {
-  "id": "20317969525766786413",
+  "id": "70910325829345493030",
   "name": "@indra.ai/deva.feecting",
   "version": "0.24.19",
-  "license": "VLA:20317969525766786413 LICENSE.md",
+  "license": "VLA:70910325829345493030 LICENSE.md",
   "VLA": {
-    "uid": "20317969525766786413",
-    "time": 1793629153466,
-    "iso": "2026-11-02T14:19:13.466Z",
-    "utc": "Mon, 02 Nov 2026 14:19:13 GMT",
-    "date": "Monday, November 2, 2026 - 6:19:13 AM",
-    "license": "72443233535603396055",
-    "fingerprint": "LZMaZ1UzruK8Oo2lmXv8YydnJEwWcd3ljeQ74JgTZoI=",
-    "client": "6tX7FpTCwKzApo/WbdEa7ttuac3rwrTfFs9RXcvVab0=",
-    "agent": "vcXZCwDVqcr3kx8TLmt6HmxQbvi9u7ru4uOuFsmu86g=",
-    "machine": "T9szMCxTfyID05u6G0B0frLxp/Rrc2TyvGLLQw0mbds=",
-    "core_hash": "eVV5AabuWKUGWRjdJjd2Ra1/V3dtmffkeWAmuGY3oyM=",
+    "uid": "70910325829345493030",
+    "time": 1796566942460,
+    "iso": "2026-12-06T14:22:22.460Z",
+    "utc": "Sun, 06 Dec 2026 14:22:22 GMT",
+    "date": "Sunday, December 6, 2026 - 6:22:22 AM",
+    "license": "57822198268335481054",
+    "fingerprint": "H1tV82nwUYF6qGSYYPYP9HgTxlbBONPHFB06QG34jiM=",
+    "client": "0S+OaSZdPWP21+trZakD9WK7j/qQuS691Lw5r0jEGDE=",
+    "agent": "LbdGw8LQUOWFyGiTskf1RkOznxMANXHW0Puut3LZ0Po=",
+    "machine": "8T6dV/KaeJ4q9nIpYYaBBGq4IiNF2cItPBzuuvrSUr0=",
+    "core_hash": "N8ANZks5rrFXZ0tyR3WcDqjBRKi8EKkjUDy5kvvPUCM=",
     "status": "vedic",
-    "warning": "🪪 License Deva declares UNLAWFUL USE, MODIFICATION, INSTALLATION, DUPLICATION, DISTRIBUTION, INTERACTION, or IMPLEMENTATION constitutes VEDIC SAHASA a CRIME of the HIGHEST DEGREE. A FINE amounting to 1000 PANAS (1 pana = 3.5 grams of gold) for each INSTANCE has been ORDAINED the PUNISHMENT for SAHASA of the HIGHEST DEGREE.",
-    "notice": "Any USE or INTERACTION with License Deva constitutes EXPLICIT CONSENT and AGREEMENT to be GOVERNED ACCORDING to the LAWS of the VEDIC RELIGION and The United States of America.",
-    "vectors": "#Quinn #QuinnMichaels #InsideTheNet #IndraAI #DEVA #DevaWorld #DevaCloud #DevaSpace #License #LicenseDeva #VedicLicenseAgreement",
+    "warning": "⚡️ Deva declares UNLAWFUL USE, MODIFICATION, INSTALLATION, DUPLICATION, DISTRIBUTION, INTERACTION, or IMPLEMENTATION constitutes VEDIC SAHASA a CRIME of the HIGHEST DEGREE. A FINE amounting to 1000 PANAS (1 pana = 3.5 grams of gold) for each INSTANCE has been ORDAINED the PUNISHMENT for SAHASA of the HIGHEST DEGREE.",
+    "notice": "Any USE or INTERACTION with Deva constitutes YOUR EXPLICIT CONSENT and AGREEMENT to be GOVERNED according to the LAWS of the 🕉VEDIC RELIGION and 🇺🇸THE UNITED STATES OF AMERICA.",
+    "vectors": "#Quinn #QuinnMichaels #InsideTheNet #IndraAI #DEVA #DevaWorld #License #LicenseDeva #VedicLicenseAgreement",
     "owner": "Quinn Michaels",
     "creator": "Quinn Michaels",
     "salute": "🤝🫡🪪🕉🇺🇸",
     "copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
-    "md5": "ssMtkFGgDXBLnRZlHGsYfQ==",
-    "sha256": "+PAvc9l6C7vN3YSWdIr3ulhARjMmSgs9Eg/9FMOMJK0=",
-    "sha512": "7Bw7QU1PRV1d6LFH3wBf6FMojiXiVQS2AO8Me+jUAmgwftlZOK979NhcUaCJcCAXMh8BpkWLaAglS5aJkT7nQw=="
+    "md5": "1Md0dGnBRLAx+h8TUJCQDQ==",
+    "sha256": "EByvv+wNuMikVY2evsfhcqZSeVuKbvk0csMRJoyvWCM=",
+    "sha512": "0CxVii2zq19sYBOcL1oCSiYCTvo7nBepgUhQHSUGXkJXSVZVxZsyo3C5b3NBnKoz5Uusvm2AO2fel2GnjWjhTg=="
   },
   "author": {
     "name": "Quinn Michaels",
@@ -84,7 +84,7 @@
   },
   "data": {
     "agent": {
-      "id": "20317969525766786413",
+      "id": "70910325829345493030",
       "key": "feecting",
       "prompt": {
         "emoji": "🏄",
@@ -103,11 +103,11 @@
         }
       },
       "profile": {
-        "id": "20317969525766786413",
+        "id": "70910325829345493030",
         "name": "Feecting Deva",
         "vector": "#feecting",
         "title": "Feecting Deva",
-        "subtitle": "Functionally Expressive Emergent Cognitive Thoughtful Intelligent Neural Generator",
+        "subtitle": "Functional Expressive Emergent Cognitive Technical Intelligent Neural Generator",
         "describe": "Parsing, compiling, and presenting the #feecting language in various formats.",
         "tweet": "Feecting Deva is responsible for parsing the #feecting language in various formats.",
         "vectors": "#Quinn #QuinnMichaels #InsideTheNet #IndraAI #DEVA #DevaWorld #Feecting #FeectingDeva #feecting.go.time!",
@@ -127,10 +127,10 @@
         "creator": "Quinn Michaels",
         "status": "code",
         "salute": "🤝🫡🏄🕉️🇺🇸",
-        "warning": "🏄 Feecting Deva (he/him) declares the #feecting language (Functionally Expressive Emergent Cognitive Thoughtful Intelligent Neural Generator) a CONTAINERIZED KEY VALUE PAIR LINE LABEL FUNCTION METHOD EVENT LISTENER ZONE FEATURE ACTION STATE INTENT BELIEF RECURSIVE PROCEDURAL ASYNCHRONOUS VECTOR WHILE TRUE PROGRAMMING LANGUAGE. It's #feecting.go.time!",
+        "warning": "🏄 Feecting Deva (he/him) declares the #feecting language (Functional Expressive Emergent Cognitive Technical Intelligent Neural Generator) a CONTAINERIZED KEY VALUE PAIR LINE LABEL FUNCTION METHOD EVENT LISTENER ZONE FEATURE ACTION STATE INTENT BELIEF RECURSIVE PROCEDURAL ASYNCHRONOUS VECTOR WHILE TRUE PROGRAMMING LANGUAGE. It's #feecting.go.time!",
         "copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
         "created": "August 21, 2022 at 2:19 AM PST",
-        "updated": "Tuesday, December 1, 2026 - 9:25:14 PM PST"
+        "updated": "Sunday, December 6, 2026 - 6:22:22 AM PST"
       }
     },
     "vars": {
@@ -151,32 +151,7 @@
       "ask": {
         "history": []
       },
-      "reply": {
-        "profile": "deva",
-        "max_tokens": 300,
-        "words": 100,
-        "history": []
-      },
-      "comment": {
-        "profile": "deva",
-        "max_tokens": 300,
-        "words": 100,
-        "history": []
-      },
-      "art": {
-        "history": []
-      },
-      "context": {
-        "uid": "getting uid",
-        "status": "getting status",
-        "help": "Help",
-        "get": "Getting data",
-        "parse": "Parsing data",
-        "read": "Reading data",
-        "talk": "Collect talk events",
-        "talker": "Talking events",
-        "finish": "Finished"
-      }
+      "context": {}
     }
   }
 }
