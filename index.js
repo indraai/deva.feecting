@@ -112,11 +112,11 @@ const FeectingDeva = new Deva({
         needle('get', opts.q.text).then(result => {
           opts.q.meta.url = opts.q.text;
           opts.q.text = result.body;
-          return this.func.parse(opts);
+          return this.utils.parse(this.lib.copy(opts));
         }).then(parsed  => {
           return resolve(parsed);
         }).catch(err => {
-          return this.error(err,opts,reject);
+          return this.err(err,opts,reject);
         });
       });
     }
@@ -136,7 +136,7 @@ const FeectingDeva = new Deva({
         this.func.tasks(parsed).then(t => {
           return resolve(t);
         }).catch(err => {
-          return this.error(err, packet, reject);
+          return this.err(err, packet, reject);
         })
       });
     },
