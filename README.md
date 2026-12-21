@@ -1,6 +1,6 @@
 # Feecting Deva
 
-[![npm](https://img.shields.io/npm/v/@indra.ai/deva.feecting)](https://www.npmjs.com/package/@indra.ai/deva.feecting) [![Tests](https://github.com/indraai/deva.feecting/actions/workflows/test.yml/badge.svg)](https://github.com/indraai/deva.feecting/actions/workflows/test.yml)
+[![npm](https://img.shields.io/npm/v/@indra.ai/deva.feecting)](https://www.npmjs.com/package/@indra.ai/deva.feecting) [![Tests](https://github.com/indraai/deva.feecting/actions/workflows/test.yml/badge.svg)](https://github.com/indraai/deva.feecting/actions/workflows/test.yml)  [![Publish](https://github.com/indraai/deva.feecting/actions/workflows/publish.yml/badge.svg)](https://github.com/indraai/deva.feecting/actions/workflows/publish.yml)
 
 Feecting Deva is the parser for the #feecting language in Indra.ai and Deva.world. Its agent key is `feecting`. The `parse` method turns Feecting text into `{text, html, data}`, and the `get` method fetches a remote Feecting script with `needle` and parses it. Ask it with `#feecting parse <text>` or `#feecting get <url>`.
 

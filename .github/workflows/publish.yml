@@ -2,7 +2,7 @@
 # Copyright ©2000-2026 Quinn Michaels; All rights reserved.
 # Owner Signature Required For Lawful Use.
 # Distributed under VLA:44290378548322292883 LICENSE.md
-name: Deva Publish
+name: Feecting Publish
 
 on:
   push:
@@ -22,6 +22,7 @@ jobs:
         with:
           node-version: 24
           registry-url: 'https://registry.npmjs.org'
+      - run: npm ci
       - run: npm test
       - name: Stage publish to npm if version is new
         run: |
