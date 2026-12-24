@@ -70,8 +70,8 @@
   },
   "homepage": "https://deva.world/devas/feecting",
   "dependencies": {
-    "@indra.ai/deva": "^1.68.38",
-    "needle": "^3.5.0"
+    "@indra.ai/deva": "^1.68.42",
+    "needle": "^3.5.1"
   },
   "eslintConfig": {
     "parserOptions": {
